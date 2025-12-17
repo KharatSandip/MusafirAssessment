@@ -14,7 +14,7 @@ namespace Musafir.Service
 	public class BookRepository : IBookRepository
 	{
 		private readonly string _filePath;
-		private const int ChunkSize = 5000; // Process 5000 books per chunk
+		private const int ChunkSize = 5000;
 
 		public BookRepository(string filePath)
 		{
@@ -46,7 +46,7 @@ namespace Musafir.Service
 						ConformanceLevel = ConformanceLevel.Fragment
 					});
 
-					xmlReader.Read(); // Move to <book>
+					xmlReader.Read();
 					var (book, invalidBook) = ParseBookHelper.ParseBook(xmlReader);
 
 					if (book != null)
@@ -106,7 +106,3 @@ namespace Musafir.Service
 		}
 	}
 }
-
-// Usage in Program.cs or Startup:
-// services.AddScoped<IBookRepository>(sp => 
-//     new ParallelBookRepository("path/to/books.xml"));

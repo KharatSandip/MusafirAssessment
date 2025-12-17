@@ -6,7 +6,6 @@ namespace Musafir.Helpers
 {
 	public static class ParseBookHelper
 	{
-		// Optimized URL validation - avoids repeated string operations
 		private static bool IsValidPublisherUrl(string publisher)
 		{
 			if (string.IsNullOrEmpty(publisher) || publisher.Length < 10)

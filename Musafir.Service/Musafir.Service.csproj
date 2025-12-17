@@ -7,7 +7,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Musafir.Data\Musafir.Data.csproj" />
     <ProjectReference Include="..\Musafir.Domain\Musafir.Domain.csproj" />
     <ProjectReference Include="..\Musafir.Helpers\Musafir.Helpers.csproj" />
     <ProjectReference Include="..\Musafir.Models\Musafir.Models.csproj" />

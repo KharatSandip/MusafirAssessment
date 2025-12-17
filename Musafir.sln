@@ -9,8 +9,6 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Musafir.Service", "Musafir.
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Musafir.Domain", "Musafir.Domain\Musafir.Domain.csproj", "{B56D0C72-4812-4241-9CDA-798E426C2B51}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Musafir.Data", "Musafir.Data\Musafir.Data.csproj", "{3832386D-755D-4FF0-8E40-58EFA20AC9DF}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Musafir.Models", "Musafir.Models\Musafir.Models.csproj", "{D4EF6770-925F-41EA-A72E-8E83A5A5189B}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Musafir.Helpers", "Musafir.Helpers\Musafir.Helpers.csproj", "{36412CFA-0602-450E-9ADD-0DAC4796774E}"
@@ -33,10 +31,6 @@ Global
 		{B56D0C72-4812-4241-9CDA-798E426C2B51}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B56D0C72-4812-4241-9CDA-798E426C2B51}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B56D0C72-4812-4241-9CDA-798E426C2B51}.Release|Any CPU.Build.0 = Release|Any CPU
-		{3832386D-755D-4FF0-8E40-58EFA20AC9DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{3832386D-755D-4FF0-8E40-58EFA20AC9DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{3832386D-755D-4FF0-8E40-58EFA20AC9DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{3832386D-755D-4FF0-8E40-58EFA20AC9DF}.Release|Any CPU.Build.0 = Release|Any CPU
 		{D4EF6770-925F-41EA-A72E-8E83A5A5189B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{D4EF6770-925F-41EA-A72E-8E83A5A5189B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D4EF6770-925F-41EA-A72E-8E83A5A5189B}.Release|Any CPU.ActiveCfg = Release|Any CPU
